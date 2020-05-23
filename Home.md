@@ -5,7 +5,7 @@ https://www.wwiionline.com/resources#game-monitor
 
 
 # Previous Development
-The original BEGM was developed by Xiperware and is located at begm.sourceforge.net. That's when the app was called Battleground Europe (WWIIOL's previous name) Game Monitor (BEGM) and many players used this excellent app for many years.
+The original BEGM was developed by Xiperware and is located at begm.sourceforge.net. That's when the app was called Battleground Europe (WWIIOL's previous name) Game Monitor (BEGM) and lots of players used this excellent app for many years.
 
 Xiper kept it up to date until 2012 and there have been recent big changes to the WWII Online world that required changes be applied to the app before it would work properly again. This is where Cornered Rat Software is working to get it fully working again so players can again utilize the great tool that Xiper created.
 
