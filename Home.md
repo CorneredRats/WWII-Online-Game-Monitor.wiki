@@ -156,3 +156,6 @@ You can keep track of significant game events including captures, attack objecti
     * 	Source code is available under the GNU General Public License v2 through SourceForge
     * 	Written in C#, ~78,000 lines, ~111 classes
     * 	In development since the release of Wiretap
+
+![](https://www.wwiionline.com/images/2017/03/09/widget_gamemap.png) ![](https://www.wwiionline.com/images/2017/03/09/widget_recentevents.png)
+![](https://www.wwiionline.com/images/2017/03/09/widget_factorystatus.png) ![](https://www.wwiionline.com/images/2017/03/09/widget_equipment.png)
