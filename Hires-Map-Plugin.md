@@ -1,5 +1,3 @@
-# Hires Map Plugin
-
 The Hires Map Plugin is an optional plugin that enables larger map sizes (additional zoom) for the Game Map. Larger sizes require additional memory and may run slower on older computers.
 
 # Download
